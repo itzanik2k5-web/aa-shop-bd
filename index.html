@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AA SHOP BD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff;
+color:#222;
+}
+
+header{
+background:#fff;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:55px;
+height:55px;
+border-radius:50%;
+}
+
+.logo h2{
+font-size:22px;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+padding:80px 8%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:#f8f8f8;
+}
+
+.hero-content h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero-content p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#000;
+color:#fff;
+text-decoration:none;
+border-radius:8px;
+}
+
+.section{
+padding:60px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+}
+
+.card-body h3{
+margin-bottom:10px;
+}
+
+.price{
+font-size:20px;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+.buy-btn{
+width:100%;
+padding:10px;
+border:none;
+background:black;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.feature-box{
+padding:25px;
+background:#f7f7f7;
+border-radius:15px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px 8%;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="https://via.placeholder.com/55x55?text=AA" alt="Logo">
+<h2>AA SHOP BD</h2>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>AA SHOP BD</h1>
+
+<p>Quality You Can Trust</p>
+
+<a href="#shop" class="btn">Shop Now</a>
+
+</div>
+
+</section>
+
+<section class="section" id="shop">
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x250?text=Product+1" alt="Product 1">
+<div class="card-body">
+<h3>Product Name</h3>
+<div class="price">499৳</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x250?text=Product+2" alt="Product 2">
+<div class="card-body">
+<h3>Product Name</h3>
+<div class="price">699৳</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x250?text=Product+3" alt="Product 3">
+<div class="card-body">
+<h3>Product Name</h3>
+<div class="price">899৳</div>
+<button class="buy-btn">Buy Now</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<h3>Fast Delivery</h3>
+<p>All Bangladesh Delivery</p>
+</div>
+
+<div class="feature-box">
+<h3>Cash On Delivery</h3>
+<p>Pay After Receiving</p>
+</div>
+
+<div class="feature-box">
+<h3>Trusted Quality</h3>
+<p>Premium Products</p>
+</div>
+
+<div class="feature-box">
+<h3>24/7 Support</h3>
+<p>Always Ready</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>AA SHOP BD</h2>
+
+<p>WhatsApp: 01577500887</p>
+
+<p>Delivery Charge: 150৳</p>
+
+<p>Cash On Delivery Available</p>
+
+<p>Facebook Page Available</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/8801577500887"
+target="_blank">
+
+WhatsApp
+
+</a>
+
+</body>
+</html>
